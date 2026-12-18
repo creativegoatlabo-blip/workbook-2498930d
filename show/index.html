@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OhRcej/HVR9Ywf4gLXwJjyiE2+XcnIPPa6JvsmgfhrE=' blob:; style-src 'sha256-ZF9I+SNWQzshICfujKuaRUPAw2Cz5Eqaigr7qnJtsOU=' blob:; img-src blob: data:; media-src blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102338">
+<title>招待席｜夜の上映会</title>
+<style>/* Hallmark · pre-emit critique P5 H4 E5 S4 R5 V4 */
+body{margin:0}
+[hidden]{display:none!important}
+#gate{--sky:oklch(26% .06 249);--night:oklch(24% .055 255);--paper:oklch(96% .036 82);--lamp:oklch(87% .132 80);--red:oklch(49% .18 29);--face:"Hiragino Sans","Yu Gothic",sans-serif;font-family:var(--face);position:relative;isolation:isolate;display:grid;place-items:center;text-align:center;min-height:100vh;min-height:100svh;box-sizing:border-box;padding:110px 18px 64px;overflow:hidden;background-color:var(--sky);color:var(--night)}
+#gate:before{position:absolute;content:"";inset:0;z-index:-4;background:radial-gradient(1.5px 1.5px at 13px 17px,var(--paper) 60%,transparent) 0 0/213px 168px,radial-gradient(1.2px 1.2px at 54px 41px,var(--lamp) 55%,transparent) 0 0/164px 223px,linear-gradient(var(--sky) 20%,oklch(35% .09 250) 67%,oklch(69% .122 33))}
+#gate .block{position:absolute;bottom:0;width:100%;height:clamp(80px,16vw,225px);z-index:-1;min-width:790px}
+#gate .lights{position:absolute;top:-4px;left:0;width:min(48vw,450px);height:auto;z-index:-1}
+#login{width:min(420px,100%);min-width:0;box-sizing:border-box;position:relative;background:var(--paper);border:solid 3px var(--night);border-radius:22px;padding:40px clamp(22px,6vw,40px) 10px;box-shadow:0 8px var(--night)}
+#login .gate-mark{position:absolute;bottom:calc(100% - 1px);left:50%;transform:translateX(-50%);width:106px;display:block}
+#login h1{font-weight:900;letter-spacing:.1em;font-size:31px;margin:0}
+#login h1:before,#login h1:after{content:"✦";margin:0 .55em;color:var(--red);vertical-align:middle;font-size:15px}
+#login p{font-size:14px;margin:10px 0 30px;line-height:1.6}
+#login label{font-size:14px;font-weight:700;display:block;text-align:left;margin-bottom:7px}
+#login .entry{display:flex;align-items:center;border:2px solid var(--night);border-radius:9px;background:oklch(99% .01 84)}
+#login input,#login button{background:none;color:inherit;border:0;font:inherit;font-size:16px;padding:0;height:50px;box-sizing:border-box}
+#login input{flex:1;width:0;padding-left:14px}
+#login .entry:focus-within{outline:3px solid var(--lamp);outline-offset:2px}
+#login input:focus{outline:none}
+#login button{cursor:pointer}
+#login #view{width:48px;display:grid;place-items:center}
+#view svg{width:23px;stroke:currentColor;stroke-width:1.6;fill:none}
+#view[aria-pressed=false] .slash{display:none}
+#login #open{border-radius:28px;background:var(--red);color:var(--paper);display:block;width:100%;font-weight:800;box-shadow:0 4px var(--night);margin-top:22px}
+#login #open:hover{background:var(--night)}
+#login [disabled]{cursor:wait}#login #open:disabled{opacity:.65;cursor:wait}
+#login button:focus-visible{outline:3px solid var(--night);outline-offset:4px}
+#login #status{min-height:36px;margin:16px 0 0;font-weight:600;color:var(--night);font-size:13px}
+</style>
+</head>
+<body>
+<div id="gate">
+ <svg class="lights" width="420" height="190" viewBox="0 0 420 190" aria-hidden="true">
+  <defs><g id="lamp" stroke="#191e29" stroke-width="3"><rect x="-19" width="38" height="88" rx="6" fill="#172336"/><rect x="-26" y="9" width="52" height="70" rx="22" fill="currentColor"/><path d="M-18 19q18 6 36 0M-23 31q23 6 46 0M-24 43q24 6 48 0M-23 55q23 6 46 0M-18 67q18 6 36 0" fill="none" opacity=".2"/><path d="M-12 29v24" stroke="#fff3b8" stroke-width="6" stroke-linecap="round" opacity=".7"/></g></defs>
+  <path d="M-20 90Q260 100 441 -42" fill="none" stroke="#101827" stroke-width="6"/><use href="#lamp" transform="translate(28 88) rotate(-6)" color="#ff7150"/><use href="#lamp" transform="translate(129 78) rotate(4) scale(.92)" color="#ffda83"/><use href="#lamp" transform="translate(218 59) rotate(-6) scale(.84)" color="#ff7150"/><use href="#lamp" transform="translate(299 29) rotate(7) scale(.76)" color="#ffda83"/><use href="#lamp" transform="translate(370 -8) rotate(8) scale(.68)" color="#ff7150"/>
+ </svg>
+ <svg class="block" preserveAspectRatio="none" viewBox="0 0 1200 190" aria-hidden="true"><defs>
+ <pattern id="street" width="400" height="190" patternUnits="userSpaceOnUse"><g fill="#17273d">
+ <path d="M0 68h52v34h39V36h22v-15h28v15h18v84h28v-28h52v-13h10V44h65v76h22V72h64v118H0Z"/>
+ <path d="M270 57V3M260 12h20M260 18h20M51 151V19M32 33h38" stroke="#17273d" stroke-width="3"/></g><path d="M54 33q89 46 200-7" stroke="#17273d" fill="none" stroke-width="2"/>
+ <g stroke="#ffbd73" stroke-width="6" stroke-dasharray="8 19 8 4 6 16"><path d="M6 80h44 M100 65h52 M100 79h29 M210 113h23 M263 78h44 M263 90h43 M340 100h41 M0 142h365"/></g></pattern></defs><rect width="1200" height="190" fill="url(#street)"/></svg>
+ <form id="login" method="post">
+ <svg class="gate-mark" viewBox="0 0 100 74" aria-hidden="true"><path d="M5 72Q-2 51 9 34L10 7Q11-4 24 6L39 18Q50 16 62 18L82 4Q93-1 92 14L93 36Q104 58 95 72Z" stroke="#182539" stroke-width="3" fill="#fff3db"/><path d="M5 50L10 32L12 7Q12-2 25 8L39 19L44 18Q40 47 5 50" fill="#322b39"/><path d="M96 44L91 35L90 12Q89-1 80 7L62 20L57 18Q68 41 96 44" fill="#ec8a31"/><path d="M11 39H46Q42 58 16 49ZM55 39H90L84 49Q60 58 55 39" fill="#fffdf7" stroke="#192434" stroke-width="2"/><g fill="#162333"><circle cx="31" cy="41" r="2"/><circle cx="70" cy="41" r="2"/><circle cx="57" cy="56" r="1.5"/></g><path d="M46 53H54L50 57Z" fill="#ee887f" stroke="#172435"/><path d="M50 57v3l4 4m-4-4-4 4 M23 56L4 52M23 61L6 64M77 56L96 52M77 61L93 64" fill="none" stroke="#172435"/></svg>
+ <h1>夜の上映会</h1>
+ <p>ご招待の方は、こちらから。</p>
+ <label for="phrase">パスワード</label>
+ <div class="entry"><input id="phrase" type="password" name="password" required autocomplete="current-password" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-describedby="status">
+ <button type="button" id="view" aria-label="パスワードを表示" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12q11-17 22 0Q12 29 1 12Z"/><circle cx="12" cy="12" r="3.5"/><path class="slash" d="M3 3l18 18"/></svg></button></div>
+ <button id="open" type="submit">会場に入る　→</button>
+ <p id="status" role="status" aria-live="polite">このブラウザでログインを保持します。</p>
+ <noscript>JavaScriptを有効にしてご覧ください。</noscript>
+ </form>
+</div>
+<div id="book" hidden></div>
+<script id="data" type="application/octet-stream">lPF66TNv6VnPR+grEUWjhYwbn+9Sf+oJeo5B0LxFDOBP11llyNI8BqQdVjRNCdFeykIn7KpmmcA0sgu6XDkTRLELzq99lMDbbJALOc+tjYL6+PF31GbXEtUm6uVtbPan4P7WOg7Mv1sS3Pi6GLQ87nR8g9lxMyWygxDpJ2ZOmNi0fbt8+mMlk8ZuPWiRJ58BWHFfNGg5odTJgrF4Fo8KXU+pGW3yJnckV45kjADBkItN1jpSr46HpwGYkyzKI/FLGPNEDHwbeqq/6gwXRqB/gguF6Zbj5vHIKFzilF8bc5rhhD7UXlPp1KA9W2VaGd04n/fJXkU6SRBNoQ/BvM86SLvlp78GP2ezN6Dk798d5+Vg8PuUdB5TswY6kZabroQQRm90cEHxxkJ4Gse9P8G1VQ/oxHI8DT5vHxobGissrnkjJO9A7c5kNZL2WddSzlZUAK+vflNpfGD7JCGrU2RLiPxkP1DTGj0aiHBUP7jFWVyChjoaGO98eUcADvyRcbVX9dYnj1nGv8uE2LlIZeCtTHEaHkfiJmeKvMyv/tQNWFbOUAtpd2arHtgzCjE1MPM8vLXbYVNtjDTIsZ27YBYWt7doQ/iVfksHZ3F/PiX7zF1xolc3yC8duXGzuaqX8e6JGoDaOzhjFs0vnE+bees1Ehjy++/BCkmSBMrEmgRVlOeC86yvQlYXicr2xh/gAIj2VDCpWj4LHS5xFizaZZHFtPGwrtJfxOMSwUUte8sB2PdHh6wXvQEl1No8xX61m3+lfS4wHcVekQLj+exCsEu/gh3XuUbFLJhX+RGMpBsJQOAVPZz0tvCrtIYzY2oJ126/2/Og6Of7Z/mtn4oJnAxMvIWQ/1SjTdrZaWouIY7tmjZ69zmfaMVdt2A/qhzjbR5930lprhAh0h025N+3D545y1mPBmlhgDfUd++w0Q6YaglGE40s89pSMEqOoGU31CEVlHe83KBi1p/LOOi4kdNisLxR7groBju1sZV/nLukimMMHB/rvd6XASqffHhyTMkaF6rvtrhmiovVmtm8c/quzh2VsIIG/qkPrr5JALYQVQUSl1mi+gMxSJfxG+OsxSB9xqovb8V4zmr7l4vI6mSsu5cKEg6lFAAVBdq90UKvSUBLmJWn6qOnZf2MBrJmvLdzyWwAtdlSamm27E21lNqbBenT5QnwQPQFPAEjMCxk/c/hUCGZV8AcXABjxGGx7V0AvUKwxB08bsWBpSQbTDIBm4HRLIgnbh8dh5aPmGC5gQd7daxHF/0323YpQBIJEUyeHnAHjkZpN7sN1DiB6mS7tcHkIcSszLGErAZZTA5B3sXSKYqKnV7hkrdq6dQgOoUIExnDRzVelDuVZXkVAjbRaGTNzIlBri4AJRpMGfTDepihyewHPsP11bhIb47r+19vT+b+5mP5ExxFInUA822vVY7ezWOyrndFBkct4rrVFUukKq74UJ3L10d2eWxcHxgNDGujA6MEirPwBNeJUhUGo4zaFixZp7n+s6ND/pF3yAM6Ojj015bfzTOUWU+BDIMAstTypn9OsjNyldglGUgtX5B2C2J+PxC/MOacKvSSb5QCqSCBV4bNuNYZlldehf4OnjQT46ud+iFI5zX2TRmPRwCqjBTsCpAf86bwZEFC80o4FgqxE1u08Ohjtv43gFrD+gN3yxK8msW3LIQnmg5614wgvNKPzPH484IDZZrgwxiO2S4kLeUwFzO+BjQWFv3r7DrNf1ZwJqROmSqmhQiZlpyxS+mCXNdZN0otlH7GHTYXBuAGzCBRLL/sYDRgguqsgJdQmLzQaVAc5/yxBIJF4Mh8vcEAFeSAfaA7nB+gzPv+89haY5bYhWEmEcMYze1gC3mkDt6VmwBRTywatkbKj85/lBfzvLUgSnNy</script>
+<script>(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const gate = $("gate"), form = $("login"), input = $("phrase"), view = $("view");
+  const enter = $("open"), status = $("status"), book = $("book");
+  const scope = new URL(".", location.href).pathname;
+  const storage = "private-screening-v1:" + scope;
+  const marker = "screening_access=";
+  const tell = message => { status.textContent = message; };
+  const encoder = new TextEncoder(), decoder = new TextDecoder();
+  const urls = new Set();
+  const pending = new AbortController();
+  let busy = false, leaving = false, session = "", channel;
+  function visible(on) {
+    input.type = on ? "text" : "password";
+    view.setAttribute("aria-pressed", String(on));
+    view.setAttribute("aria-label", on ? "パスワードを隠す" : "パスワードを表示");
+  }
+  view.onclick = () => { visible(input.type === "password"); input.focus(); };
+  input.oninput = () => { input.removeAttribute("aria-invalid"); tell(""); };
+
+  function tag() {
+    try {
+      return document.cookie.split(/;\s*/).find(v => v.startsWith(marker))?.slice(marker.length) || "";
+    } catch { return ""; }
+  }
+  function setTag(value) {
+    try {
+      document.cookie = marker + value + "; Max-Age=" + (value ? 34560000 : 0)
+        + "; Path=" + scope + "; SameSite=Strict" + (location.protocol === "https:" ? "; Secure" : "");
+      return tag() === value;
+    } catch { return false; }
+  }
+  function stored(action, value) {
+    return new Promise((resolve, reject) => {
+      let closed = false;
+      const stop = () => { closed = true; reject(new Error("Storage unavailable")); };
+      const request = indexedDB.open(storage, 1);
+      const timer = setTimeout(stop, 3000);
+      request.onupgradeneeded = () => request.result.createObjectStore("access");
+      request.onerror = request.onblocked = stop;
+      request.onsuccess = () => {
+        clearTimeout(timer);
+        const db = request.result;
+        if (closed) { db.close(); return; }
+        try {
+          const tx = db.transaction("access", action === "get" ? "readonly" : "readwrite");
+          const obj = tx.objectStore("access");
+          const op = action === "get" ? obj.get("active")
+            : action === "set" ? obj.put(value, "active") : obj.delete("active");
+          tx.oncomplete = () => resolve(op.result);
+          tx.onabort = stop;
+        } catch { stop(); }
+        finally { db.close(); }
+      };
+    });
+  }
+  async function remember(key) {
+    const id = Array.from(crypto.getRandomValues(new Uint8Array(16)),
+      v => v.toString(16).padStart(2,"0")).join("");
+    try {
+      await stored("set", {id, key});
+      if (!leaving && setTag(id)) return id;
+      await stored("clear");
+    } catch {}
+    return "";
+  }
+  function clearView() {
+    leaving = true;
+    pending.abort();
+    document.querySelectorAll("audio,video").forEach(el => el.pause());
+    book.querySelectorAll("dialog[open]").forEach(el => el.close());
+    book.hidden = true;
+    book.replaceChildren();
+    for (const src of urls) URL.revokeObjectURL(src);
+    urls.clear();
+    try { history.replaceState(null, "", location.pathname); } catch {}
+  }
+  async function logout() {
+    if (leaving) return;
+    clearView();
+    setTag("");
+    channel?.postMessage("out");
+    await stored("clear").catch(()=>{});
+    location.reload();
+  }
+  function expire() {
+    if (leaving) return;
+    clearView();
+    location.reload();
+  }
+  function verifySession() {
+    if (session && !tag()) expire();
+  }
+  try {
+    channel = new BroadcastChannel(storage);
+    channel.onmessage = event => { if (event.data === "out") expire(); };
+  } catch {}
+  addEventListener("focus", verifySession);
+  addEventListener("pageshow", verifySession);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) verifySession(); });
+
+  function decode64(text) {
+    if (Uint8Array.fromBase64) return Uint8Array.fromBase64(text);
+    const count = text.length * 3 / 4 - (text.endsWith("==") ? 2 : text.endsWith("=") ? 1 : 0);
+    const bytes = new Uint8Array(count);
+    for (let i = 0; i < text.length; i += 65536) {
+      const part = atob(text.slice(i, i + 65536));
+      for (let j = 0; j < part.length; j++) bytes[i * 3 / 4 + j] = part.charCodeAt(j);
+    }
+    return bytes;
+  }
+  const packet = decode64($("data").textContent.trim());
+  async function derive(pass) {
+    const raw = await crypto.subtle.importKey("raw", encoder.encode(pass), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({
+      name:"PBKDF2", salt:packet.subarray(0,16), iterations:600000, hash:"SHA-256"
+    }, raw, {name:"AES-GCM", length:256}, false, ["decrypt"]);
+  }
+  function decrypt(key, name, bytes) {
+    return crypto.subtle.decrypt({
+      name:"AES-GCM", iv:bytes.subarray(0,12), additionalData:encoder.encode("show:v1:" + name)
+    }, key, bytes.subarray(12));
+  }
+  async function fetchAsset(key, name) {
+    if (!/^[a-f0-9]{32}\.txt$/.test(name)) throw new Error("Invalid asset");
+    const response = await fetch("./" + name, {
+      signal:pending.signal, credentials:"omit", redirect:"error", mode:"same-origin"
+    });
+    if (!response.ok) throw new Error("Unavailable asset");
+    return decrypt(key, name, decode64((await response.text()).trim()));
+  }
+  function asURL(data, type) {
+    if (leaving) throw new Error("Closed");
+    const url = URL.createObjectURL(new Blob([data], { type }));
+    urls.add(url);
+    return url;
+  }
+  function loadTag(tag) {
+    return new Promise((resolve, reject) => {
+      tag.onload = resolve;
+      tag.onerror = () => reject(new Error("Cannot load component"));
+      document.head.append(tag);
+    });
+  }
+  function viewerFor(key, files, images) {
+    const cache = new Map();
+    return Object.freeze({
+      image(name) {
+        if (!images.has(name)) throw new Error("Unknown image");
+        return images.get(name);
+      },
+      async media(name) {
+        const entry = files.find(item => item.name === name);
+        if (leaving || !entry) throw new Error("Unknown media");
+        if (!cache.has(name)) {
+          cache.set(name, fetchAsset(key, entry.path).then(bytes => {
+            if (entry.size !== bytes.byteLength) throw new Error("Unexpected media size");
+            const url = asURL(bytes, entry.mime);
+            new Uint8Array(bytes).fill(0);
+            return url;
+          }).catch(error => { cache.delete(name); throw error; }));
+        }
+        return cache.get(name);
+      },
+      logout
+    });
+  }
+  function unpack(data, images) {
+    const bytes = new Uint8Array(data);
+    try {
+      const header = new DataView(data).getUint32(0);
+      const app = JSON.parse(decoder.decode(bytes.subarray(4, 4 + header)));
+      let offset = 4 + header;
+      for (const {name, mime, size} of app.pictures) {
+        images.set(name, asURL(bytes.subarray(offset, offset + size), mime));
+        offset += size;
+      }
+      if (offset !== bytes.length) throw new Error("Invalid content");
+      return app;
+    } finally { bytes.fill(0); }
+  }
+  async function present(key, manifest) {
+    const images = new Map();
+    const app = unpack(await fetchAsset(key, manifest.app), images);
+    if (leaving) return;
+    const viewer = viewerFor(key, manifest.streams, images);
+    const substitute = text => text.replace(/(?:\.\/)?media\/([a-zA-Z0-9_.-]+\.(?:png|jpe?g|webp))\b/gi,
+      (_, name) => viewer.image(name));
+    const styles = document.createElement("link");
+    styles.rel = "stylesheet";
+    styles.href = asURL(substitute(app.css), "text/css");
+    await loadTag(styles);
+    if (leaving) return;
+    window.viewer = viewer;
+    book.innerHTML = substitute(app.html);
+    document.title = app.title;
+    if (images.has("cat.png")) {
+      const icon = document.createElement("link");
+      icon.rel = "icon";
+      icon.href = images.get("cat.png");
+      document.head.append(icon);
+    }
+    gate.hidden = true;
+    book.hidden = false;
+    const script = document.createElement("script");
+    script.src = asURL(app.js, "text/javascript");
+    await loadTag(script);
+    const target = location.hash.slice(1);
+    if (target && document.getElementById(target)) document.getElementById(target).scrollIntoView();
+  }
+  async function open(pass, token) {
+    if (busy || leaving) return;
+    busy = enter.disabled = true;
+    input.disabled = true;
+    input.removeAttribute("aria-invalid");
+    tell("パスワードを確認しています…");
+    let accepted = false;
+    try {
+      let key;
+      if (token) {
+        const saved = await stored("get");
+        if (!saved || token !== saved.id) throw new Error("Expired");
+        key = saved.key;
+      } else {
+        key = await derive(pass);
+        pass = "";
+      }
+      const manifest = JSON.parse(decoder.decode(await decrypt(key, "index", packet.subarray(16))));
+      accepted = true;
+      if (leaving) return;
+      if (token) {
+        if (tag() !== token) return expire();
+        setTag(token);
+        session = token;
+      } else session = await remember(key);
+      if (leaving) return;
+      tell("まもなく開演です。場内を準備しています…");
+      await present(key, manifest);
+      tell("");
+    } catch (error) {
+      if (leaving) return;
+      input.disabled = false;
+      if (accepted) {
+        book.hidden = true;
+        gate.hidden = false;
+        tell("読み込めませんでした。通信状況を確認して再読み込みしてください。");
+      } else if (token) {
+        if (tag() === token) setTag("");
+        tell("もう一度パスワードを入力してください。");
+      } else if (error.name === "OperationError") {
+        tell("パスワードをご確認ください。");
+        input.setAttribute("aria-invalid", "true");
+        input.focus();
+      } else tell("ページを再読み込みして、もう一度お試しください。");
+    } finally {
+      if (!leaving) busy = enter.disabled = false;
+    }
+  }
+
+  form.onsubmit = event => {
+    event.preventDefault();
+    const phrase = input.value.normalize("NFKC").toUpperCase().replace(/[-\sー−–—]/g, "");
+    input.value = "";
+    visible(false);
+    if (!phrase) return tell("パスワードを入力してください。");
+    open(phrase, "");
+  };
+  if (!window.crypto?.subtle || window.top !== window.self) {
+    enter.disabled = input.disabled = true;
+    tell("HTTPSのページを新しいタブで開いてください。");
+    return;
+  }
+  const id = tag();
+  if (id) open("", id);
+})();
+</script>
+</body></html>
